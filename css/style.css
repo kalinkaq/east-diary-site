@@ -1,0 +1,542 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+    --cream: #FAF8F2;
+    --pink: #E9D5D0;
+    --sage: #A9B6A0;
+    --dark: #51443C;
+    --light: #EDE6DA;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--dark);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ШАПКА И НАВИГАЦИЯ */
+
+.header {
+    min-height: 85px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--light);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #BD8E91;
+}
+
+.navigation {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+   color: #A8797B;
+}
+
+.navigation a.active {
+    border-bottom: 2px solid #D6A9A7;
+}
+
+/* ГЛАВНАЯ */
+
+.hero {
+    padding: 65px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    min-height: 560px;
+}
+
+.hero-content h1,
+.page-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.hero-content > p:not(.eyebrow) {
+    max-width: 470px;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    height: 430px;
+    border-radius: 48% 48% 10px 10px;
+}
+
+.eyebrow {
+    color: #A8797B;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.button {
+    display: inline-block;
+    background: var(--sage);
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #899B80;
+    transform: translateY(-2px);
+}
+
+/* ОБЩИЕ СЕКЦИИ */
+
+.section {
+    padding: 65px 7%;
+}
+
+.section h2,
+.culture-section h2,
+.program-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 500;
+    margin: 12px 0 20px;
+}
+
+.section-text {
+    max-width: 720px;
+    margin-bottom: 35px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #51443C12;
+}
+
+.info-card img {
+    height: 220px;
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card-label {
+    color: #A8797B;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.card-content p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.card-content a,
+.culture-section a {
+    color: #9B7774;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ЦИТАТА */
+
+.quote-section {
+    margin: 30px 7% 70px;
+    padding: 60px 25px;
+    background: var(--pink);
+    text-align: center;
+    border-radius: 12px;
+}
+
+.quote-section > p {
+    font-size: 35px;
+}
+
+.quote-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 500;
+    max-width: 650px;
+    margin: 15px auto;
+}
+
+.quote-section span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* ВНУТРЕННИЕ СТРАНИЦЫ */
+
+.page-container {
+    padding: 45px 7% 70px;
+}
+
+.page-heading {
+    text-align: center;
+    padding: 45px 0;
+}
+
+.page-heading h1 {
+    font-size: clamp(36px, 5vw, 54px);
+}
+
+.anchor-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+    padding: 15px;
+    background: #F0EAE1;
+    border-radius: 30px;
+}
+
+.anchor-nav a {
+    font-size: 13px;
+    padding: 5px 12px;
+}
+
+.anchor-nav a:hover {
+    color: #A8797B;
+}
+
+/* КУЛЬТУРА */
+
+.culture-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+    padding: 40px 0;
+    margin-bottom: 30px;
+    scroll-margin-top: 20px;
+}
+
+.culture-section img {
+    height: 340px;
+    border-radius: 12px;
+}
+
+.culture-section.reverse img {
+    order: 2;
+}
+
+.culture-section p {
+    margin-bottom: 15px;
+}
+
+/* ПРОФИЛЬ */
+
+.profile-section {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 260px;
+    border-radius: 12px;
+}
+
+.profile-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.profile-info p {
+    margin: 7px 0;
+}
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.profile-links a {
+    color: #997276;
+    font-size: 14px;
+}
+
+.program-card {
+    background: #EDEFE8;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.staff-card img {
+    height: 230px;
+}
+
+.staff-card {
+    background: white;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.staff-card .card-content {
+    padding: 20px;
+}
+
+/* ФОРМА */
+
+.form-section {
+    max-width: 650px;
+    margin: 0 auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form > label {
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+input:not([type="radio"]):not([type="hidden"]),
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #E5DED5;
+    background: var(--cream);
+    border-radius: 8px;
+    font-family: inherit;
+    color: var(--dark);
+    font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--sage);
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    font-size: 14px;
+}
+
+form button {
+    margin-top: 15px;
+}
+
+/* ПОДВАЛ */
+
+.footer {
+    padding: 25px 7%;
+    border-top: 1px solid var(--light);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 12px;
+}
+
+/* АДАПТИВНОСТЬ: ПЛАНШЕТЫ */
+
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navigation {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        gap: 25px;
+        padding: 45px 5%;
+    }
+
+    .hero-image img {
+        height: 350px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .culture-section {
+        gap: 25px;
+    }
+}
+
+/* АДАПТИВНОСТЬ: ТЕЛЕФОНЫ */
+
+@media (max-width: 600px) {
+    .header {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navigation {
+        gap: 10px 15px;
+    }
+
+    .navigation a {
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 35px 6%;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 40px 6%;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .page-container {
+        padding: 25px 5% 50px;
+    }
+
+    .page-heading {
+        padding: 25px 0;
+    }
+
+    .culture-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .culture-section img {
+        height: 250px;
+    }
+
+    .culture-section.reverse img {
+        order: 0;
+    }
+
+    .profile-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+    }
+
+    .profile-photo {
+        width: 100%;
+        height: 300px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    .quote-section {
+        margin: 20px 5%;
+        padding: 35px 20px;
+    }
+
+    .quote-section h2 {
+        font-size: 24px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
