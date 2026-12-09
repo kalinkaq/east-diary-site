@@ -1,0 +1,42 @@
+
+{
+    "student": {
+        "name": "Субботина Анна Алексеевна",
+        "program": "Востоковедение",
+        "university": "НИУ ВШЭ Санкт-Петербург",
+        "email": "aalsubbotina@edu.hse.ru",
+        "photo": "images/аня.png",
+        "work1": "https://kalinkaq.github.io/site/index.html",
+        "work2": "file:///Users/annasubbotina/Documents/eastdiary/index.html"
+    },
+    "program": {
+        "name": "Востоковедение",
+        "direction": "58.03.01 Востоковедение и африканистика",
+        "institute": "Институт востоковедения и африканистики",
+        "description": "Образовательная программа сочетает традиции петербургской школы востоковедения с современными исследованиями стран Востока. Студенты изучают восточные языки, историю, культуру, общество, экономику и международные отношения.",
+        "languages": [
+            "Китайский",
+            "Японский",
+            "Корейский",
+            "Вьетнамский",
+            "Арабский"
+        ],
+        "website": "https://spb.hse.ru/ba/oriental/"
+    },
+    "staff": [
+        {
+            "position": "Академический руководитель",
+            "name": "Солощева Мария Алексеевна",
+            "email": "msoloshcheva@hse.ru",
+            "photo": "images/director.jpg",
+            "website": "https://www.hse.ru/staff/soloshcheva"
+        },
+        {
+            "position": "Менеджер образовательной программы",
+            "name": "Супонина Елена Алексеевна",
+            "email": "esuponina@hse.ru",
+            "photo": "images/manager.jpg",
+            "website": "https://www.hse.ru/org/persons/728810443"
+        }
+    ]
+}
